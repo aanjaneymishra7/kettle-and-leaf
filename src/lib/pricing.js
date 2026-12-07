@@ -1,4 +1,5 @@
 // Prices, pack sizes, coupons and shipping. Pure functions: unit-tested in tests/unit/pricing.test.js.
+import { BUGS } from './bugs.js';
 
 /** Pack sizes. Bigger packs cost less per gram. Base price is for 100 g. */
 export const PACKS = [
@@ -53,7 +54,7 @@ export function totals(lines, { coupon = null, delivery = 'standard' } = {}) {
   let discount = 0;
   const c = coupon ? checkCoupon(coupon, subtotal) : null;
   if (c && c.ok) {
-    if (c.coupon.kind === 'percent') discount = Math.round(subtotal * c.coupon.value / 100);
+    if (c.coupon.kind === 'percent') discount = Math.round(subtotal * c.coupon.value / (BUGS ? 1000 : 100));   // bug 1: 1% instead of 10%
     if (c.coupon.kind === 'flat') discount = Math.min(c.coupon.value, subtotal);
   }
   const afterDiscount = subtotal - discount;

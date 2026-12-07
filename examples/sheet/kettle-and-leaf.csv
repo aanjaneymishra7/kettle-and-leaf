@@ -1,0 +1,23 @@
+Test,Step,Expected
+Browse a category from the home page,"Go to ""./""",
+Browse a category from the home page,Click Chai link,2 teas
+Show only green teas that are in stock,Go to shop,
+Show only green teas that are in stock,Click Green,4 teas
+Show only green teas that are in stock,Click In stock only,3 teas
+Show only green teas that are in stock,,Sikkim Temi Green
+Search teas by flavour,Go to shop,
+Search teas by flavour,"Fill in ""Search teas"" with ""rose""",
+Search teas by flavour,Click Search button,1 tea matching
+Search teas by flavour,,Rose Cardamom Green
+Apply a coupon in the cart,Go to tea/masala-chai-blend,
+Apply a coupon in the cart,Click Add to cart button,Added 1 × 100 g to your cart.
+Apply a coupon in the cart,Go to cart,
+Apply a coupon in the cart,"Fill in ""Coupon code"" with ""CHAI10""",
+Apply a coupon in the cart,Click Apply button,CHAI10 applied
+Apply a coupon in the cart,,₹427
+Sign-up refuses an email with no domain ending,Go to signup,
+Sign-up refuses an email with no domain ending,"Fill in ""Name"" with ""Asha Rao""",
+Sign-up refuses an email with no domain ending,"Fill in ""Email"" with ""asha@example""",
+Sign-up refuses an email with no domain ending,Click Create account button,Enter a valid email address.
+Your account needs a login,Go to account,Log in
+Your account needs a login,Click Create an account link,Create an account

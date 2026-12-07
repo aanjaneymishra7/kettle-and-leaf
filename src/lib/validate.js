@@ -1,3 +1,4 @@
+import { BUGS } from './bugs.js';
 // Form validation. Each function returns an object of field -> message for the fields that are wrong ({} when all good).
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -60,7 +61,7 @@ export function validatePayment(p, now = new Date()) {
 export function validateSignup(s) {
   const e = {};
   if (clean(s.name).length < 2) e.name = 'Enter your name.';
-  if (!EMAIL.test(clean(s.email))) e.email = 'Enter a valid email address.';
+  if (!(BUGS ? /^[^\s@]+@[^\s@]+$/ : EMAIL).test(clean(s.email))) e.email = 'Enter a valid email address.';   // bug 3: sign-up accepts an email with no domain ending
   const pw = String(s.password ?? '');
   if (pw.length < 8) e.password = 'Use at least 8 characters.';
   else if (!/[a-z]/i.test(pw) || !/\d/.test(pw)) e.password = 'Use letters and at least one number.';

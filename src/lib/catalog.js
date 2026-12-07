@@ -1,3 +1,4 @@
+import { BUGS } from './bugs.js';
 // Loading data (fetched at runtime from /data/*.json) and the shop's search, filter, sort and paging.
 
 const BASE = import.meta.env?.BASE_URL ?? '/';
@@ -29,7 +30,7 @@ export function query(products, f) {
     (!q || [p.name, p.origin, p.description, ...p.notes].join(' ').toLowerCase().includes(q)) &&
     (!cats.length || cats.includes(p.category)) &&
     p.price <= max &&
-    (f.inStock !== '1' || p.stock > 0));
+    (f.inStock !== '1' || p.stock > 0 || BUGS));   // bug 2: out-of-stock teas still shown
   const sort = SORTS[f.sort] ? f.sort : 'featured';
   const by = {
     featured: (a, b) => Number(b.featured) - Number(a.featured) || b.rating - a.rating,

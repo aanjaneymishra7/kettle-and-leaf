@@ -53,7 +53,7 @@ test('paging and the back button', async ({ page }) => {
 
 test('every page in the menu opens, and deep links work on a fresh load', async ({ page }) => {
   await page.goto('./');
-  for (const [link, heading] of [['Shop', 'All teas'], ['Journal', 'Journal'], ['Contact', 'Get in touch'], ['Log in', 'Log in']]) {
+  for (const [link, heading] of [['Shop', 'All teas'], ['Journal', 'Journal'], ['Contact', 'Get in touch'], ['For testers', 'Practise testing on this shop'], ['Log in', 'Log in']]) {
     await nav(page, link);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
   }

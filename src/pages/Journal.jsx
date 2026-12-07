@@ -2,10 +2,14 @@ import { Link, useParams } from 'react-router-dom';
 import { Crumbs, Failed, Loading, useTitle } from '../components/ui.jsx';
 import NotFound from './NotFound.jsx';
 import { useData } from '../lib/useData.js';
+import { useEffect } from 'react';
+import { BUGS } from '../lib/bugs.js';
 
 export function Journal() {
   useTitle('Journal');
   const { data, error, loading } = useData('posts');
+  // bug 5: an uncaught error in the browser console every time the journal opens
+  useEffect(() => { if (BUGS) setTimeout(() => { const post = undefined; post.readingTime(); }, 0); }, []);
   return (
     <div className="wrap section narrow">
       <h1>Journal</h1>

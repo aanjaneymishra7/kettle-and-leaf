@@ -1,3 +1,4 @@
+import { BUGS } from '../lib/bugs.js';
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 
@@ -5,7 +6,7 @@ import { Link } from 'react-router-dom';
 export function TeaTin({ tea, size = 'md' }) {
   const [light, dark] = tea.colors;
   return (
-    <svg className={`tin tin-${size}`} viewBox="0 0 120 150" role="img" aria-label={`${tea.name} tin`}>
+    <svg className={`tin tin-${size}`} viewBox="0 0 120 150" role="img" aria-label={BUGS ? undefined : `${tea.name} tin`}>
       <rect x="18" y="20" width="84" height="122" rx="8" fill={light} />
       <rect x="14" y="10" width="92" height="20" rx="5" fill={dark} />
       <rect x="18" y="58" width="84" height="46" fill={dark} />
