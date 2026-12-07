@@ -1,0 +1,14 @@
+[
+  { "slug": "how-to-make-masala-chai", "title": "How to make masala chai at home", "date": "2026-11-28", "minutes": 4, "tag": "Recipe",
+    "excerpt": "Simmer, don't steep. A five-minute method that tastes like the chai stall down the road.",
+    "body": ["Good chai is cooked, not steeped. Put 1 cup of water, 1 crushed cardamom pod and a thin slice of ginger in a pan and bring it to a boil.", "Add 2 teaspoons of Masala Chai Blend and let it boil for a minute until the water turns deep red.", "Pour in 1 cup of milk and sugar to taste. Let it rise to the top of the pan twice, lowering the heat each time.", "Strain into cups. Pour from a height if you want froth."] },
+  { "slug": "first-flush-vs-second-flush", "title": "First flush or second flush?", "date": "2026-11-10", "minutes": 3, "tag": "Guide",
+    "excerpt": "Darjeeling picks its tea in seasons. Here's how spring and summer cups differ.",
+    "body": ["First flush is picked in March and April after the winter rest. The cup is light, golden and floral.", "Second flush comes in May and June. The leaves are fuller and the cup is darker, with the muscatel grape note.", "If you like delicate tea, start with first flush. If you add milk, choose second flush or Assam."] },
+  { "slug": "water-temperature-matters", "title": "Why water temperature matters", "date": "2026-10-21", "minutes": 3, "tag": "Guide",
+    "excerpt": "Boiling water can make green tea bitter. A simple guide to getting the temperature right.",
+    "body": ["Black tea and chai like water at a full boil, 95 to 100 °C.", "Green and white teas are more delicate. Use water at 75 to 85 °C, or let boiled water rest for two or three minutes.", "Each tea page in our shop lists the temperature, time and amount we recommend."] },
+  { "slug": "visiting-a-tea-estate", "title": "A morning at a Nilgiri tea estate", "date": "2026-09-30", "minutes": 5, "tag": "Story",
+    "excerpt": "We spent a frosty morning watching winter tea being picked near Coonoor.",
+    "body": ["Frost tea is picked in January, when the cold slows the bushes down and the leaves build up flavour.", "Pickers start at seven, when the mist is still in the valleys, and only take two leaves and a bud.", "By ten, the leaves are withering in long troughs. By evening, they're rolled, oxidised and dried."] }
+]

@@ -1,0 +1,5 @@
+{
+  "darjeeling-first-flush": [{ "name": "Ritika", "rating": 5, "text": "Exactly the muscatel note I remember from Darjeeling.", "date": "2026-10-02" }, { "name": "Arjun", "rating": 4, "text": "Lovely, but brew it short or it turns bitter.", "date": "2026-09-14" }],
+  "masala-chai-blend": [{ "name": "Meera", "rating": 5, "text": "Tastes like the chai at Pune station. Simmer it, don't steep it.", "date": "2026-11-20" }],
+  "assam-breakfast": [{ "name": "Kabir", "rating": 5, "text": "Strong enough for my morning. Great with milk.", "date": "2026-08-30" }]
+}
