@@ -16,11 +16,13 @@ test('home page loads its data and links into the shop', async ({ page }) => {
 test('filters, search, sort and pages live in the URL and survive a reload', async ({ page }) => {
   await page.goto('shop');
   await expect(page.locator('#results-count')).toHaveText('14 teas');
-  await page.getByRole('checkbox', { name: 'Green' }).check();
+  await page.getByRole('checkbox', { name: 'Green' }).click();   // checked state comes from the URL, which updates a moment later
+  await expect(page.getByRole('checkbox', { name: 'Green' })).toBeChecked();
   await expect(page.locator('#results-count')).toHaveText('4 teas');
   await page.getByLabel('Sort by').selectOption('price-desc');
   await expect(page.locator('.card h3').first()).toHaveText('Kashmiri Kahwa');
-  await page.getByRole('checkbox', { name: 'In stock only' }).check();
+  await page.getByRole('checkbox', { name: 'In stock only' }).click();   // checked state comes from the URL, which updates a moment later
+  await expect(page.getByRole('checkbox', { name: 'In stock only' })).toBeChecked();
   await expect(page.locator('#results-count')).toHaveText('3 teas');
   await expect(page).toHaveURL(/cat=green/);
   await expect(page).toHaveURL(/inStock=1/);
